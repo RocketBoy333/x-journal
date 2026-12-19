@@ -1,7 +1,7 @@
 ---
 title: Hello, Markdown web
 description: The X Journal arrives on the Markdown web. Plain text, no gatekeeper, the way Gen X likes it.
-author: Jeff Schrader
+author: RocketBoy
 pubDate: Sat, 19 Dec 2026 12:00:00 GMT
 ---
 
@@ -19,4 +19,4 @@ Episodes will land here as journal pages: show notes, essays, and links to liste
 
 More soon. We have been figuring it out on our own since about 1978. We are not stopping now.
 
-— Jeff
+— RocketBoy
