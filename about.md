@@ -27,3 +27,7 @@ Episodes are published as video posts on X, with the journal's home at [GenX Tur
 - [GenX Turns Fifty RSS feed](https://genxturnsfifty.blog/feed/)
 - [RocketBoy on X: @GTurns60699](https://x.com/gturns60699)
 - [RocketBoy333 on Suno](https://suno.com/@rocketboy333) — original songs
+
+## Value for Value
+
+The X Journal runs on Value for Value: if an episode gave you something, send something back. A $1 PayPal donation helps defray the subscription fees that keep the journal running: [Support The X Journal](https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7)
