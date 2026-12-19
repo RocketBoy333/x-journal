@@ -19,4 +19,5 @@ The episodes live as video posts on X (@GTurns60699); the journal's home page is
 - [Episode V – The Baby Boomers (born 1946–1964)](https://x.com/gturns60699/status/2123909651825598601)
 - [Episode VI – Generation X (born 1965–1980)](https://x.com/gturns60699/status/2126456458502164925)
 - [Episode VII – The Millennials (born 1981–1996)](https://x.com/gturns60699/status/2128952802982691262)
-- [Generation Z (born 1997–2012)](https://x.com/gturns60699/status/2131527360738627810) — listed as Episode VII on the home page; numbering to confirm
+- [Episode VIII – Generation Z (born 1997–2012)](https://x.com/gturns60699/status/2131527360738627810)
+- [Episode IX – Generation Alpha (born roughly 2010 to 2024 (ish))](https://x.com/gturns60699/status/2134001693830651944)
