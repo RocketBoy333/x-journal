@@ -26,3 +26,4 @@ Episodes are published as video posts on X, with the journal's home at [GenX Tur
 - [The X Journal home page](https://genxturnsfifty.blog/the-x-journal/)
 - [GenX Turns Fifty RSS feed](https://genxturnsfifty.blog/feed/)
 - [Jeff on X: @GTurns60699](https://x.com/gturns60699)
+- [RocketBoy333 on Suno](https://suno.com/@rocketboy333) — original songs
