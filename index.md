@@ -1,7 +1,7 @@
 ---
 title: The X Journal
 description: A Gen X journal in podcast form. The generation that raised itself, now raising its voice.
-author: Jeff Schrader
+author: RocketBoy
 ---
 
 # The X Journal
@@ -14,6 +14,7 @@ This site is the journal in plain Markdown, written for the Markdown web. Episod
 
 ## Latest
 
+- [Sixty is the new Fifty](2026/12/19/sixty-is-the-new-fifty.md) — December 19, 2026. Nine episodes in, the generations series is complete, and the journal is growing up with its host.
 - [Hello, Markdown web](2026/12/19/hello-markdown-web.md) — December 19, 2026. Why The X Journal is publishing here, in plain text, on purpose.
 
 ## Pages
