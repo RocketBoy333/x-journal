@@ -19,5 +19,6 @@ This site is the journal in plain Markdown, written for the Markdown web. Episod
 ## Pages
 
 - [Episodes](episodes.md) — the archive, intro through the generations series
+- [Music](music.md) — RocketBoy333 on Suno, 57 original songs
 - [About The X Journal](about.md)
 - [December 2026](2026/12/index.md)
