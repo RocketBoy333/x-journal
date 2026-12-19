@@ -1,7 +1,7 @@
 ---
 title: Episodes
 description: The X Journal episode archive, from the intro through the generations series.
-author: Jeff Schrader
+author: RocketBoy
 ---
 
 # Episodes
