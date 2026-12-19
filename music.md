@@ -1,12 +1,12 @@
 ---
 title: Music
 description: RocketBoy333 on Suno — original songs across garage rock, EDM, club, tropical soft rock, and industrial metal.
-author: Jeff Schrader
+author: RocketBoy
 ---
 
 # Music
 
-Jeff writes and produces original songs on Suno as [RocketBoy333](https://suno.com/@rocketboy333).
+RocketBoy writes and produces original songs on Suno as [RocketBoy333](https://suno.com/@rocketboy333).
 
 > OG Gen-X. Eclectic styles. You can find just about anything here on this channel. If you have to ask. Whatever. [It's a complete sentence]
 
