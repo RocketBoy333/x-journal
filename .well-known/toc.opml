@@ -6,7 +6,7 @@
 
 		<title>The X Journal</title>
 
-		<dateModified>Sat, 19 Dec 2026 12:00:00 GMT</dateModified>
+		<dateModified>Sat, 19 Dec 2026 14:30:00 GMT</dateModified>
 
 		</head>
 
@@ -16,7 +16,7 @@
 
 			<outline text="December 2026" type="calendarMonth" name="12" url="https://md.genxturnsfifty.blog/2026/12/index.md">
 
-				<outline text="December 19" type="calendarDay" name="19" url="https://md.genxturnsfifty.blog/2026/12/19/hello-markdown-web.md" />
+				<outline text="December 19" type="calendarDay" name="19" url="https://md.genxturnsfifty.blog/2026/12/19/sixty-is-the-new-fifty.md" />
 
 				</outline>
 
