@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>The X Journal</title>
+    <link>https://genxturnsfifty.blog/the-x-journal/</link>
+    <description>The X Journal by RocketBoy — a Gen X journal and podcast, one generation at a time. We are the latchkey generation. Still here. Still relevant. Value for Value: https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+    <language>en-us</language>
+    <copyright>RocketBoy</copyright>
+    <itunes:author>RocketBoy</itunes:author>
+    <itunes:summary>The X Journal by RocketBoy — a Gen X journal and podcast, one generation at a time. Still here. Still relevant.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://md.genxturnsfifty.blog/podcast/cover-3000.jpg"/>
+    <image><url>https://md.genxturnsfifty.blog/podcast/cover-3000.jpg</url><title>The X Journal</title><link>https://genxturnsfifty.blog/the-x-journal/</link></image>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:owner><itunes:name>RocketBoy</itunes:name><itunes:email>RocketBoy333@proton.me</itunes:email></itunes:owner>
+    <podcast:funding url="https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7">Support The X Journal — Value for Value</podcast:funding>
+    <item>
+      <title>Channel Intro</title>
+      <description>The X Journal channel intro. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep00-channel-intro.mp3" length="559914" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep00-channel-intro.mp3</guid>
+      <itunes:duration>0:35</itunes:duration>
+      <itunes:episode>0</itunes:episode>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode I – What's Next</title>
+      <description>Episode I of The X Journal: what's next. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep01-whats-next.mp3" length="1007694" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep01-whats-next.mp3</guid>
+      <itunes:duration>1:03</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode II – Keep Your Head on a Swivel</title>
+      <description>Episode II of The X Journal: keep your head on a swivel. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep02-head-on-a-swivel.mp3" length="5351150" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep02-head-on-a-swivel.mp3</guid>
+      <itunes:duration>5:34</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode III – The GI Generation (born 1901–1927)</title>
+      <description>Episode III of The X Journal: the GI Generation, born 1901–1927. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep03-gi-generation.mp3" length="4878048" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep03-gi-generation.mp3</guid>
+      <itunes:duration>5:05</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode IV – The Silent Generation (born 1928–1945)</title>
+      <description>Episode IV of The X Journal: the Silent Generation, born 1928–1945. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep04-silent-generation.mp3" length="4088916" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep04-silent-generation.mp3</guid>
+      <itunes:duration>4:15</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode V – The Baby Boomers (born 1946–1964)</title>
+      <description>Episode V of The X Journal: the Baby Boomers, born 1946–1964. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep05-baby-boomers.mp3" length="5183310" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep05-baby-boomers.mp3</guid>
+      <itunes:duration>5:24</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode VI – Generation X (born 1965–1980)</title>
+      <description>Episode VI of The X Journal: Generation X, born 1965–1980. The latchkey generation. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep06-generation-x.mp3" length="4661492" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep06-generation-x.mp3</guid>
+      <itunes:duration>4:51</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode VII – The Millennials (born 1981–1996)</title>
+      <description>Episode VII of The X Journal: the Millennials, born 1981–1996. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep07-millennials.mp3" length="4030543" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep07-millennials.mp3</guid>
+      <itunes:duration>4:12</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode VIII – Generation Z (born 1997–2012)</title>
+      <description>Episode VIII of The X Journal: Generation Z, born 1997–2012. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep08-generation-z.mp3" length="3883085" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep08-generation-z.mp3</guid>
+      <itunes:duration>4:03</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode IX – Generation Alpha (born ~2010–2024)</title>
+      <description>Episode IX of The X Journal: Generation Alpha, born ~2010–2024. The series finale. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Sat, 19 Dec 2026 24:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep09-generation-alpha.mp3" length="10812758" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep09-generation-alpha.mp3</guid>
+      <itunes:duration>11:16</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
