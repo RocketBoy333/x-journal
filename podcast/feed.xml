@@ -125,5 +125,16 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Episode X – What's Next (2027-2032)</title>
+      <description>Episode X of The X Journal: what's next, 2027–2032 — the next five-plus years. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep10-whats-next-2027-2032.mp3" length="6415838" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/ep10-whats-next-2027-2032.mp3</guid>
+      <itunes:duration>6:41</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
