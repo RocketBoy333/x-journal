@@ -136,5 +136,16 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Episode XI - The Next Chapter (2033-2042)</title>
+      <description>RocketBoy looks ahead to 2033-2042, the next chapter. Home: https://genxturnsfifty.blog/the-x-journal/ · Markdown edition: https://md.genxturnsfifty.blog/index.md · Support (Value for Value, $1): https://www.paypal.com/ncp/payment/PLB-6TDQ4RU6MHH7</description>
+      <pubDate>Fri, 01 Jan 2027 15:40:00 GMT</pubDate>
+      <enclosure url="https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/the-x-journal-ep11-the-next-chapter.mp3" length="3923186" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://github.com/RocketBoy333/x-journal/releases/download/podcast-v1/the-x-journal-ep11-the-next-chapter.mp3</guid>
+      <itunes:duration>4:05</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
